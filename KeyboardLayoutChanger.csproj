@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>KeyboardLayoutChanger</AssemblyName>
+    <RootNamespace>KeyboardLayoutChanger</RootNamespace>
+    <ApplicationIcon>assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <Deterministic>true</Deterministic>
+    <Version>1.0.0</Version>
+    <Product>键盘布局自动切换</Product>
+    <AssemblyTitle>键盘布局自动切换</AssemblyTitle>
+    <Description>内置键盘使用日式布局，外接键盘自动切换为美式 QWERTY。</Description>
+    <Company>KeyboardLayoutChanger</Company>
+    <Copyright>Copyright © 2026</Copyright>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="assets\app.ico" LogicalName="KeyboardLayoutChanger.app.ico" />
+    <EmbeddedResource Include="assets\tray-jp.ico" LogicalName="KeyboardLayoutChanger.tray-jp.ico" />
+    <EmbeddedResource Include="assets\tray-us.ico" LogicalName="KeyboardLayoutChanger.tray-us.ico" />
+  </ItemGroup>
+
+</Project>
