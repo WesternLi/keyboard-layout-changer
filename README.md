@@ -81,7 +81,7 @@
 
 ## 构建
 
-需要安装 .NET SDK（本机为 .NET 9）。项目目标框架是 .NET Framework 4.8，以便生成无需额外安装运行时的单文件 EXE。
+需要安装 .NET SDK。项目目标框架是 .NET Framework 4.8，以便生成无需额外安装运行时的单文件 EXE。s
 
 ```powershell
 dotnet build KeyboardLayoutChanger.csproj -c Release
